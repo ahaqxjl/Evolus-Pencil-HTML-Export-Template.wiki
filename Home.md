@@ -1,8 +1,8 @@
-Welcome to the Evolus Pencil HTML Export Template wiki!
+# Welcome to the Evolus Pencil HTML Export Template wiki!
 
 This is the first version of this Export Template.
 
-To Install:
+### To Install:
   1. Download all the files as 'Zip'
   2. Open the 'Evolus Pencil' Software
   3. Click on 'Tools' > 'Manage Export Template...' from the main menu
@@ -12,7 +12,7 @@ To Install:
   7. Close the 'Manage Export Template...' Screen, You will get a message confirming the installation
 
 
-To Use:
+### To Use:
   1. Once installed (see above), you can use this Template by exporting your Wireframe document.
   2. Open the 'Evolus Pencil' Software
   3. Click on 'Document' > 'Export Document...' from the main menu
