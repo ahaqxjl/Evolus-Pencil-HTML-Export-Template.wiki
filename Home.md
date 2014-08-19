@@ -4,12 +4,14 @@ This is the first version of this Export Template.
 
 ### To Install:
   1. Download all the files as 'Zip'
-  2. Open the 'Evolus Pencil' Software
-  3. Click on 'Tools' > 'Manage Export Template...' from the main menu
-  4. Make sure that 'Exporting for HTML Documents' is selected.
-  5. Click on 'Install New Template...'
-  6. A file browser will open, navigate to the ZIP file you just downloaded and select the file
-  7. Close the 'Manage Export Template...' Screen, You will get a message confirming the installation
+  2. Extract contents of the Zip archive and identify a 'bin' directory
+  3. You should see another ZIP file inside the 'bin' directory, this is what should be installed.
+  4. Open the 'Evolus Pencil' Software
+  5. Click on 'Tools' > 'Manage Export Template...' from the main menu
+  6. Make sure that 'Exporting for HTML Documents' is selected.
+  7. Click on 'Install New Template...'
+  8. A file browser will open, navigate to the ZIP file in the 'bin' directory and select the file
+  9. Close the 'Manage Export Template...' Screen, You will get a message confirming the installation
 
 
 ### To Use:
