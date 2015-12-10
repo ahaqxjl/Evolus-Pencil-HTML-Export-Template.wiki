@@ -3,7 +3,7 @@
 This is the first version of this Export Template.
 
 ### To Install:
-  1. Download [Left_and_bottom_panel_with_page_notes.zip](https://github.com/ahaqxjl/Evolus-Pencil-HTML-Export-Template/releases/download/V0.1/Left_and_bottom_panel_with_page_notes.zip)
+  1. Download [Left_and_bottom_panel_with_page_notes_0.1.zip](https://github.com/ahaqxjl/Evolus-Pencil-HTML-Export-Template/releases/download/V0.1/Left_and_bottom_panel_with_page_notes_0.1.zip)
   2. Open the 'Evolus Pencil' Software
   3. Click on 'Tools' > 'Manage Export Template...' from the main menu
   4. Make sure that 'Exporting for HTML Documents' is selected.
